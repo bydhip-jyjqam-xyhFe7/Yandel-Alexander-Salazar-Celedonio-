@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hierba del Sapo | Planta Medicinal</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #f2f7f0; color: #2d3436; line-height: 1.6; }
+  header {
+    background: linear-gradient(135deg, #2d6a4f 0%, #40916c 60%, #74c69d 100%);
+    color: white; text-align: center; padding: 60px 20px 40px;
+  }
+  header h1 { font-size: 2.8rem; margin-bottom: 10px; }
+  header p { font-size: 1.2rem; opacity: 0.95; max-width: 700px; margin: 0 auto; }
+  .badge { display: inline-block; background: #d8f3dc; color: #1b4332; padding: 6px 14px; border-radius: 20px; font-weight: 700; font-size: 0.85rem; margin-top: 18px; }
+  .container { max-width: 1000px; margin: -20px auto 40px; padding: 0 20px; }
+  .card { background: white; border-radius: 16px; padding: 28px; margin-bottom: 20px; box-shadow: 0 8px 25px rgba(0,0,0,0.08); }
+  .card h2 { color: #2d6a4f; margin-bottom: 12px; font-size: 1.6rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 15px; }
+  .beneficio { background: #edf7f0; border-left: 4px solid #40916c; padding: 16px; border-radius: 10px; }
+  .beneficio strong { display: block; color: #1b4332; margin-bottom: 4px; }
+  .pasos { counter-reset: paso; list-style: none; }
+  .pasos li { padding: 12px 12px 12px 48px; position: relative; border-bottom: 1px dashed #ddd; }
+  .pasos li:last-child { border: none; }
+  .pasos li::before { counter-increment: paso; content: counter(paso); position: absolute; left: 0; top: 10px; width: 32px; height: 32px; background: #2d6a4f; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; }
+  .alerta { background: #fff3cd; border: 1px solid #ffdf7e; border-radius: 12px; padding: 18px; }
+  .alerta h3 { color: #856404; margin-bottom: 8px; }
+  .btn { display: inline-block; background: #2d6a4f; color: white; padding: 13px 24px; border-radius: 30px; text-decoration: none; font-weight: 700; margin-top: 15px; }
+  .btn:hover { background: #1b4332; }
+  footer { text-align: center; padding: 20px; color: #777; font-size: 0.9rem; }
+  @media (max-width: 600px) { header h1 { font-size: 2rem; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div style="font-size:3rem;">🌿🐸</div>
+  <h1>Hierba del Sapo</h1>
+  <p><i>Eryngium heterophyllum</i> — Una de las plantas medicinales más usadas en México para apoyar la salud renal y digestiva.</p>
+  <span class="badge">✦ PLANTA MEDICINAL TRADICIONAL ✦</span>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>¿Qué es la Hierba del Sapo?</h2>
+    <p>Es una planta espinosa de color verde azulado, con hojas en forma de roseta y flores pequeñas. Crece de forma silvestre en México y Centroamérica. En la medicina tradicional se usa principalmente la planta completa, seca o fresca, en infusión.</p>
+    <p style="margin-top:10px;"><strong>Nombre científico:</strong> <i>Eryngium heterophyllum</i> &nbsp;|&nbsp; <strong>Otros nombres:</strong> Hierba del sapo, cardo santo, yerba del sapo</p>
+  </div>
+
+  <div class="card">
+    <h2>Usos tradicionales más conocidos</h2>
+    <div class="grid">
+      <div class="beneficio"><strong>🫘 Apoyo renal</strong>Se usa tradicionalmente como diurética, para apoyar la eliminación de líquidos y la salud de los riñones.</div>
+      <div class="beneficio"><strong>🩸 Colesterol y triglicéridos</strong>En la herbolaria mexicana es una de las plantas más mencionadas para apoyar el control de lípidos.</div>
+      <div class="beneficio"><strong>🍽️ Digestión</strong>Se utiliza para apoyar la digestión y disminuir la sensación de pesadez después de comer.</div>
+      <div class="beneficio"><strong>🧪 Depurativa</strong>Se considera una planta depurativa, usada en curas tradicionales de limpieza.</div>
+    </div>
+    <p style="font-size:0.9rem; color:#666; margin-top:12px;">* Estos usos son tradicionales, no sustituyen un tratamiento médico.</p>
+  </div>
+
+  <div class="card">
+    <h2>¿Cómo se prepara? (Infusión tradicional)</h2>
+    <ol class="pasos">
+      <li><strong>Hierve 1 litro de agua</strong> en una olla limpia.</li>
+      <li><strong>Agrega 1 puñado</strong> de hierba del sapo seca (aprox. 10-15 g).</li>
+      <li><strong>Apaga el fuego, tapa</strong> y deja reposar 10 a 15 minutos.</li>
+      <li><strong>Cuela</strong> y tómalo tibio. Tradicionalmente se toma 1 taza antes de cada comida.</li>
+    </ol>
+  </div>
+
+  <div class="card alerta">
+    <h3>⚠️ Precauciones importantes</h3>
+    <ul style="padding-left:20px;">
+      <li>No se recomienda en embarazo, lactancia ni en niños.</li>
+      <li>Si tienes enfermedad renal, diabetes, hipertensión o tomas medicamentos, consulta a tu médico antes de usarla.</li>
+      <li>No usar por periodos prolongados sin supervisión.</li>
+      <li>Suspende su uso si presentas malestar, mareo o dolor abdominal.</li>
+    </ul>
+  </div>
+
+  <div class="card" style="text-align:center;">
+    <h2>¿Quieres conseguirla?</h2>
+    <p>Se vende en mercados, tiendas naturistas y herbolarias, seca o en bolsitas para té. Busca que sea 100% hierba del sapo, sin mezclas.</p>
+    <a class="btn" href="https://wa.me/5215500000000?text=Hola,%20quiero%20información%20sobre%20la%20hierba%20del%20sapo" target="_blank">Pedir por WhatsApp</a>
+  </div>
+
+</div>
+
+<footer>
+  Información con fines educativos y tradicionales. Consulta a un profesional de la salud antes de usarla.<br>
+  © 2026 Hierba del Sapo
+</footer>
+
+</body>
+</html>
